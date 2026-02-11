@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<QOT_CLIENT_CONFIG version="1.0">
+  
+    <!--  QOT 服务端IP -->
+    <QOT_SERVER_IP>172.31.235.13</QOT_SERVER_IP>	
+
+    <!--  QOT 服务端监听端口 -->
+    <QOT_SERVER_PORT>9003</QOT_SERVER_PORT>		
+
+    <!--  QOT 服务端ID -->
+    <QOT_SERVER_ID>3</QOT_SERVER_ID>	
+
+</QOT_CLIENT_CONFIG>
+
+ 
