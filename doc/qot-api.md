@@ -12,7 +12,7 @@ qot_client_interface.h:描述应用程序接口(API)原型
 静态库：libqot_client_interface.a
 注意依赖库的链接，目前依赖libqot_client.so。
 # API说明
-##QotClientInterface::Send
+## QotClientInterface::Send
 功能：
 数据提供方调用（ALICE方调用）。
 
@@ -32,7 +32,7 @@ qot_client_interface.h:描述应用程序接口(API)原型
 
 **备注**：若函数执行失败，会通过YACL_THROW 抛出异常。 另：send_blocks.size（）≤ 512;
 
-##QotClientInterface::Recv
+## QotClientInterface::Recv
 功能：
 数据接收方调用（BOB方调用）。
 
@@ -62,7 +62,7 @@ void Recv(const std::shared_ptr<link::Context> &ctx,const dynamic_bitset<uint128
         <QOT_SERVER_ID>1</QOT_SERVER_ID>
     </QOT_CLIENT_CONFIG>
 
-###配置项说明
+### 配置项说明
 | 配置项| 说明 |
 |------|------|
 | QOT_SERVER_IP  | 配置QOT服务端的连接IP |
